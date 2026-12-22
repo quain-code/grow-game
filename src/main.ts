@@ -20,9 +20,7 @@ const categories: Category[] = [
 let selected: string[] = [];
 let screen: "title" | "game" | "ending" = "title";
 
-const app = document.querySelector<HTMLDivElement>("#app");
-
-if (!app) throw new Error("App root not found");
+const app = document.querySelector<HTMLDivElement>("#app")!;
 
 function renderIsland() {
   const has = (id: string) => selected.includes(id);

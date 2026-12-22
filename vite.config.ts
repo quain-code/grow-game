@@ -1,6 +1,9 @@
+
 import { defineConfig } from 'vite'
 
 export default defineConfig({
-  plugins: [],
-  base: '/grow-game/',
+  base: './',
+  server: {
+    host: '0.0.0.0',
+  },
 })
